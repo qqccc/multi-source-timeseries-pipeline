@@ -4,7 +4,7 @@ An ongoing research and data-engineering project for reproducible analysis of gl
 
 ## Overview
 
-The project processes long time-series remote-sensing data to support disturbance analysis over forested pixels. Work began during a summer 2026 internship as an AI Algorithm and Data Engineering Intern (June–August 2026), where the author progressively designed and built the data-processing pipeline, and the project has continued after the internship.
+The project processes long time-series remote-sensing data to support disturbance analysis over forested pixels. Work began during a summer 2026 internship as an AI Algorithm and Data Engineering Intern (June-August 2026), where the author progressively designed and built the data-processing pipeline, and the project has continued after the internship.
 
 This is not a published or submitted paper. The repository describes engineering work only.
 
@@ -13,6 +13,10 @@ This is not a published or submitted paper. The repository describes engineering
 - Initial download scale: **1,956,756 pixels × 594 time steps**.
 - Through step-by-step quality control, filtering, and analysis-usability assessment, the final high-quality analysis set is **733,653 pixels**.
 - The reduction from the initial download to the analysis set reflects deliberate, documented curation rather than a single filtering step.
+
+![Data curation result](assets/data-curation-result.svg)
+
+This reduction reflects documented curation for analysis readiness; it is not presented as a runtime, monetary-savings, or model-performance claim.
 
 ## Pipeline Design
 
