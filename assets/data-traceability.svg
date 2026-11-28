@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Traceability in remote sensing data engineering</title>
+  <desc id="desc">Diagram showing how each processing stage records input versions, parameters, and output versions, so an exported dataset carries a complete lineage back to acquisition.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08281e"/><stop offset="1" stop-color="#155044"/></linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3 Z" fill="#79d6bb"/></marker>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <text x="72" y="82" fill="#f5fffb" font-family="Segoe UI,Arial,sans-serif" font-size="42" font-weight="700">Version Lineage Per Stage</text>
+  <text x="72" y="122" fill="#b4dfd0" font-family="Segoe UI,Arial,sans-serif" font-size="20">Every stage records: input version · its own parameters · output version</text>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <rect x="72" y="180" width="1056" height="88" rx="16" fill="#0d3c32" stroke="#58b99d" stroke-width="2"/>
+    <text x="110" y="222" fill="#e7fff6" font-size="20" font-weight="600">Stage n</text>
+    <text x="110" y="250" fill="#b4dfd0" font-size="15">e.g. quality control</text>
+    <text x="400" y="222" fill="#e7fff6" font-size="17">inputs: stage n−1 output version</text>
+    <text x="400" y="250" fill="#b4dfd0" font-size="15">fixed before running</text>
+    <text x="820" y="222" fill="#e7fff6" font-size="17">outputs: stage n output version</text>
+    <text x="820" y="250" fill="#b4dfd0" font-size="15">recorded with pass/fail counts</text>
+
+    <line x1="600" y1="268" x2="600" y2="316" stroke="#79d6bb" stroke-width="3" marker-end="url(#arrow)"/>
+
+    <rect x="72" y="320" width="1056" height="88" rx="16" fill="#1a4f46" stroke="#7be0c4" stroke-width="2"/>
+    <text x="600" y="356" text-anchor="middle" fill="#e7fff6" font-size="21" font-weight="600">Analysis-ready export</text>
+    <text x="600" y="386" text-anchor="middle" fill="#c3ebdb" font-size="16">carries the version of every upstream stage that produced it</text>
+
+    <line x1="600" y1="408" x2="600" y2="456" stroke="#79d6bb" stroke-width="3" marker-end="url(#arrow)"/>
+  </g>
+  <rect x="72" y="460" width="1056" height="120" rx="18" fill="#0d3c32" stroke="#58b99d" stroke-width="2"/>
+  <text x="600" y="500" text-anchor="middle" fill="#b4dfd0" font-size="20" font-weight="600">Principles behind the lineage</text>
+  <text x="600" y="534" text-anchor="middle" fill="#e7fff6" font-size="17">configuration changes are versioned like code changes · failures logged per record, never silently dropped</text>
+  <text x="600" y="562" text-anchor="middle" fill="#e7fff6" font-size="17">reruns continue from the last checkpoint and only rerun affected downstream stages</text>
+  <text x="72" y="636" fill="#85c6b1" font-family="Segoe UI,Arial,sans-serif" font-size="14">Principles stated at design level only · no real parameter values or configuration included</text>
+</svg>
