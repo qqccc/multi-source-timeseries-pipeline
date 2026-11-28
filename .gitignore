@@ -1,0 +1,10 @@
+.env
+data/
+outputs/
+checkpoints/
+*.log
+*.tif
+*.tiff
+*.npy
+*.csv
+*.parquet
