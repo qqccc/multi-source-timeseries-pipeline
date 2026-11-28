@@ -2,6 +2,9 @@
 
 This document describes the reproducibility principles used in the pipeline. It states the practices at the level of principles only; no real parameter values, file paths, or runnable configuration are provided here.
 
+
+![Data lineage per stage](../assets/data-traceability.svg)
+
 ## Version Records
 
 - Every processing stage records the version of its inputs, its own parameters, and its outputs.
