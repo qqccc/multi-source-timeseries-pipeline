@@ -2,6 +2,10 @@
 
 This document describes the abstract stages of the data-engineering pipeline. It is a design description only; no source code, data, or concrete configuration is published in this repository.
 
+
+
+![Pipeline stages overview](../assets/pipeline-overview.svg)
+
 ## Stages
 
 1. **Data acquisition** — long time-series remote-sensing products for the study extent are downloaded in an organized, resumable manner. Each download records its source, extent, and completion state so that interrupted acquisitions can continue without re-downloading finished parts.
