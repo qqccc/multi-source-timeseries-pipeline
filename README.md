@@ -16,7 +16,7 @@ This is not a published or submitted paper. The repository describes engineering
 
 ![Data curation result](assets/data-curation-result.svg)
 
-This reduction reflects documented curation for analysis readiness; it is not presented as a runtime, monetary-savings, or model-performance claim.
+The funnel summarizes what the curation did and what it produced: starting from 1,956,756 pixels across 594 time steps, staged validation, quality control, filtering, and analysis-usability assessment retained 733,653 pixels (37.49%) as the final analysis-ready set. Every stage in between reports its own pass/fail counts, so the narrowing is auditable rather than a single opaque filter. This reduction reflects documented curation for analysis readiness; it is not presented as a runtime, monetary-savings, or model-performance claim.
 
 ## Pipeline Design
 
@@ -30,6 +30,8 @@ The pipeline was built and advanced step by step, with engineering focus on:
 
 ![Pipeline stages overview](assets/pipeline-overview.svg)
 
+The stage diagram shows how the pipeline was actually run end-to-end: resumable acquisition feeds validation, validation feeds chunked processing, and checkpoints persist every stage's state so interrupted runs continue instead of restarting. The practical effect of this design is that multi-year processing could be stopped and resumed at any point without losing work, and the record count at each stage can be reported from acquisition down to export.
+
 ## Reproducibility Principles
 
 - Each processing stage records its inputs, parameters, and outputs.
@@ -38,6 +40,8 @@ The pipeline was built and advanced step by step, with engineering focus on:
 - No analysis is run on data that has not passed the preceding QC stage.
 
 ![Data lineage per stage](assets/data-traceability.svg)
+
+The lineage diagram captures the reproducibility guarantee behind the above: each stage records the upstream version it consumed, its own parameters, and its output version, so any exported dataset carries a complete lineage back to acquisition. The practical effect is that results can be reproduced or audited later without re-running the whole pipeline, and configuration changes are treated like code changes that invalidate only the affected downstream stages.
 
 ## Status and Data-access Boundaries
 
