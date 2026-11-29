@@ -28,12 +28,16 @@ The pipeline was built and advanced step by step, with engineering focus on:
 - **Reproducible experimental workflows**: fixed parameter sets, logged runs, and re-runnable steps.
 - **Data filtering and screening**: documented, auditable criteria for which pixels enter the final analysis set.
 
+![Pipeline stages overview](assets/pipeline-overview.svg)
+
 ## Reproducibility Principles
 
 - Each processing stage records its inputs, parameters, and outputs.
 - Reruns start from the last completed checkpoint instead of from scratch.
 - Screening and QC steps are explicit and separated, so that the effect of each stage on the data count can be reported.
 - No analysis is run on data that has not passed the preceding QC stage.
+
+![Data lineage per stage](assets/data-traceability.svg)
 
 ## Status and Data-access Boundaries
 
