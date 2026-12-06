@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
-  <title id="title">Remote sensing recovery pipeline</title>
+  <title id="title">Multi-source time-series pipeline</title>
   <desc id="desc">Six-stage pipeline diagram: data acquisition, validation, chunked processing, checkpoint and resume, quality control, and analysis-ready export.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08281e"/><stop offset="1" stop-color="#155044"/></linearGradient>

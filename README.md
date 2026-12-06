@@ -1,10 +1,10 @@
-# Remote Sensing Recovery Pipeline
+# Multi-Source Time-Series Pipeline
 
-An ongoing research and data-engineering project for reproducible analysis of global forest wind/fire disturbance. This repository documents the pipeline design and engineering practices; it does not contain source data, raw imagery, or result datasets.
+An ongoing data-engineering project for reproducible analysis of global disturbance events across long time-series raster products. This repository documents the pipeline design and engineering practices; it does not contain source data, raw imagery, or result datasets.
 
 ## Overview
 
-The project processes long time-series remote-sensing data to support disturbance analysis over forested pixels. Work began during a summer 2026 internship as an AI Algorithm and Data Engineering Intern (June-August 2026), where the author progressively designed and built the data-processing pipeline, and the project has continued after the internship.
+The project processes long time-series raster products to support disturbance analysis over large pixel grids. Work began during a summer 2026 internship as an AI Algorithm and Data Engineering Intern (June-August 2026), where the author progressively designed and built the data-processing pipeline, and the project has continued after the internship.
 
 Quick start (teaching-grade skeleton, synthetic data only): `python demo.py`.
 
@@ -59,5 +59,5 @@ This skeleton is illustrative, not the research pipeline. It runs on randomly ge
 
 - Status: ongoing research / data-engineering project.
 - This repository is documentation-led. It carries only the teaching-grade skeleton described above, which demonstrates checkpoint/resume and per-stage pass/fail counting on synthetic data; the production processing code is not published here.
-- No raw remote-sensing data, derived result datasets, credentials, private configuration, or absolute local paths are included.
+- No raw source data, derived result datasets, credentials, private configuration, or absolute local paths are included.
 - No publication, submission, author-order, or research-conclusion claims are made here.

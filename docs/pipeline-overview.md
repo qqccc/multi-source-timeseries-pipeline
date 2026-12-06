@@ -8,7 +8,7 @@ This document describes the abstract stages of the data-engineering pipeline. It
 
 ## Stages
 
-1. **Data acquisition** — long time-series remote-sensing products for the study extent are downloaded in an organized, resumable manner. Each download records its source, extent, and completion state so that interrupted acquisitions can continue without re-downloading finished parts.
+1. **Data acquisition** — long time-series raster products for the study extent are downloaded in an organized, resumable manner. Each download records its source, extent, and completion state so that interrupted acquisitions can continue without re-downloading finished parts.
 
 2. **Validation** — downloaded inputs are checked for completeness, nodata consistency, coordinate reference integrity, and expected temporal coverage. Files that fail validation are quarantined and reported rather than silently dropped.
 

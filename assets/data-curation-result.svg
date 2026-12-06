@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
-  <title id="title">Remote sensing data curation result</title>
+  <title id="title">Multi-source data curation result</title>
   <desc id="desc">A funnel diagram showing 1,956,756 pixels across 594 time steps at initial download and 733,653 pixels in the final high-quality analysis set, retaining 37.49 percent after screening.</desc>
   <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08281e"/><stop offset="1" stop-color="#155044"/></linearGradient><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3 Z" fill="#79d6bb"/></marker></defs>
   <rect width="1200" height="675" fill="url(#bg)"/>

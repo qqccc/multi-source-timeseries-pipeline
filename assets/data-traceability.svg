@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
-  <title id="title">Traceability in remote sensing data engineering</title>
+  <title id="title">Traceability in multi-source data engineering</title>
   <desc id="desc">Diagram showing how each processing stage records input versions, parameters, and output versions, so an exported dataset carries a complete lineage back to acquisition.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08281e"/><stop offset="1" stop-color="#155044"/></linearGradient>
