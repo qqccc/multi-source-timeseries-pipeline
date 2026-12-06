@@ -1,6 +1,6 @@
 # Pipeline Overview
 
-This document describes the abstract stages of the data-engineering pipeline. It is a design description only; no source code, data, or concrete configuration is published in this repository.
+This document describes the abstract stages of the data-engineering pipeline. It is a design description; the repository additionally carries a small teaching-grade skeleton (`pipeline.py` / `demo.py`, runnable via `python demo.py`) that demonstrates stage ordering, per-stage pass/fail counts, and checkpoint/resume on synthetic data. That skeleton is a toy illustration, not the production pipeline, and no real data, parameters, or production source code are published here.
 
 
 

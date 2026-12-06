@@ -6,6 +6,8 @@ An ongoing research and data-engineering project for reproducible analysis of gl
 
 The project processes long time-series remote-sensing data to support disturbance analysis over forested pixels. Work began during a summer 2026 internship as an AI Algorithm and Data Engineering Intern (June-August 2026), where the author progressively designed and built the data-processing pipeline, and the project has continued after the internship.
 
+Quick start (teaching-grade skeleton, synthetic data only): `python demo.py`.
+
 This is not a published or submitted paper. The repository describes engineering work only.
 
 ## Data Scale and Curation
@@ -43,9 +45,19 @@ The stage diagram shows how the pipeline was actually run end-to-end: resumable 
 
 The lineage diagram captures the reproducibility guarantee behind the above: each stage records the upstream version it consumed, its own parameters, and its output version, so any exported dataset carries a complete lineage back to acquisition. The practical effect is that results can be reproduced or audited later without re-running the whole pipeline, and configuration changes are treated like code changes that invalidate only the affected downstream stages.
 
+## Minimal Reference Skeleton
+
+To make the documented promises checkable rather than merely asserted, the repository now includes a small teaching-grade skeleton:
+
+- `pipeline.py` — a `Stage` abstract base class, a `CheckpointStore` that writes one JSON per completed stage under `outputs/checkpoints/`, and the six documented stages in strict order, each returning pass/fail counts.
+- `demo.py` — runs the stages on **synthetic** pixel records and prints the per-stage pass/fail table, then resumes a second run from the checkpoints so already-completed stages are skipped instead of repeated.
+- `tests/test_checkpoint_skip.py` — one test for the one load-bearing behavior: a completed stage is not re-run on rerun.
+
+This skeleton is illustrative, not the research pipeline. It runs on randomly generated fake records, and its counts have no relationship to the real project numbers above (1,956,756 pixels × 594 time steps, 733,653 analysis-ready pixels, 37.49%). The real processing code, its configuration, and its data are not part of this repository.
+
 ## Status and Data-access Boundaries
 
 - Status: ongoing research / data-engineering project.
-- No source code is published in this repository; this is a documentation-only portfolio repository.
+- This repository is documentation-led. It carries only the teaching-grade skeleton described above, which demonstrates checkpoint/resume and per-stage pass/fail counting on synthetic data; the production processing code is not published here.
 - No raw remote-sensing data, derived result datasets, credentials, private configuration, or absolute local paths are included.
 - No publication, submission, author-order, or research-conclusion claims are made here.
